@@ -1,5 +1,12 @@
 # @backstage/plugin-catalog-common
 
+## 1.2.4-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/catalog-model@1.10.5-next.0
+
 ## 1.2.3
 
 ### Patch Changes

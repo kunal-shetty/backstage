@@ -1,5 +1,16 @@
 # @backstage/plugin-catalog-backend-module-github
 
+## 0.14.5-next.1
+
+### Patch Changes
+
+- c055295: The GitHub multi-org catalog provider now uses the shared GraphQL client with throttling and retries, matching the single-org provider. Large `githubOrg` syncs are less likely to fail on secondary rate limits or transient GitHub 5xx errors.
+- Updated dependencies
+  - @backstage/catalog-model@1.10.5-next.0
+  - @backstage/backend-plugin-api@1.13.0-next.1
+  - @backstage/plugin-catalog-common@1.2.4-next.0
+  - @backstage/plugin-catalog-node@5.0.0-next.1
+
 ## 0.14.5-next.0
 
 ### Patch Changes

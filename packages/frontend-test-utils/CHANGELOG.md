@@ -1,5 +1,14 @@
 # @backstage/frontend-test-utils
 
+## 1.0.2-next.1
+
+### Patch Changes
+
+- e6e2091: Added `lodash` to the dependencies. Both packages include code from other packages in their build output, and that code imports `lodash`, which package managers that don't hoist dependencies, such as pnpm with `hoist: false`, could not resolve.
+- Updated dependencies
+  - @backstage/plugin-app@0.6.3-next.1
+  - @backstage/frontend-app-api@1.0.3-next.1
+
 ## 1.0.2-next.0
 
 ### Patch Changes

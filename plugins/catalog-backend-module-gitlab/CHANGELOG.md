@@ -1,5 +1,17 @@
 # @backstage/plugin-catalog-backend-module-gitlab
 
+## 0.8.13-next.1
+
+### Patch Changes
+
+- 150e6c1: Added glob pattern support for `catalog.providers.gitlab.<id>.entityFilename` in `GitlabDiscoveryEntityProvider`, including push event handling for matching added, removed, and modified files. This includes patterns such as `**/catalog-info.y?(a)ml` to discover both `.yaml` and `.yml` catalog files.
+- Updated dependencies
+  - @backstage/catalog-model@1.10.5-next.0
+  - @backstage/backend-defaults@0.20.1-next.1
+  - @backstage/backend-plugin-api@1.13.0-next.1
+  - @backstage/plugin-catalog-common@1.2.4-next.0
+  - @backstage/plugin-catalog-node@5.0.0-next.1
+
 ## 0.8.13-next.0
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # @backstage/frontend-app-api
 
+## 1.0.3-next.1
+
+### Patch Changes
+
+- 48d3ce5: Plugin owner references are now normalized without importing catalog model source files. Short owner names still default to groups in the manifest namespace or `default`.
+
 ## 1.0.3-next.0
 
 ### Patch Changes

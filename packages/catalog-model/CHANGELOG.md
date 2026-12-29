@@ -1,5 +1,11 @@
 # @backstage/catalog-model
 
+## 1.10.5-next.0
+
+### Patch Changes
+
+- 7b95998: Fixed importing `@backstage/catalog-model/alpha` from ESM projects in Node, which failed with an error saying that the module `lodash/isEqual` could not be found.
+
 ## 1.10.4
 
 ### Patch Changes

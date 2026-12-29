@@ -1,5 +1,12 @@
 # @backstage/plugin-scaffolder-common
 
+## 2.4.2-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/catalog-model@1.10.5-next.0
+
 ## 2.4.1
 
 ### Patch Changes

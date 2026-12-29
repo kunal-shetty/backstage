@@ -1,5 +1,15 @@
 # @backstage/plugin-connections-example-backend
 
+## 0.1.8-next.1
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/backend-defaults@0.20.1-next.1
+  - @backstage/backend-plugin-api@1.13.0-next.1
+  - @backstage/catalog-client@1.16.6-next.0
+  - @backstage/plugin-catalog-node@5.0.0-next.1
+
 ## 0.1.8-next.0
 
 ### Patch Changes

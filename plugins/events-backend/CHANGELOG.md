@@ -1,5 +1,13 @@
 # @backstage/plugin-events-backend
 
+## 0.6.10-next.1
+
+### Patch Changes
+
+- 5abf05a: The event bus cleanup now removes old events in larger batches and only checks for stale subscribers again when there may be more to remove, so large backlogs of old events are cleared several times faster.
+- Updated dependencies
+  - @backstage/backend-plugin-api@1.13.0-next.1
+
 ## 0.6.10-next.0
 
 ### Patch Changes

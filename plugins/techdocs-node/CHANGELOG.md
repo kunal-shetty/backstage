@@ -1,5 +1,13 @@
 # @backstage/plugin-techdocs-node
 
+## 2.4.1-next.1
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/catalog-model@1.10.5-next.0
+  - @backstage/backend-plugin-api@1.13.0-next.1
+
 ## 2.4.1-next.0
 
 ### Patch Changes

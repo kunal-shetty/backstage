@@ -1,5 +1,14 @@
 # @backstage/plugin-notifications-backend
 
+## 0.6.13-next.1
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/catalog-model@1.10.5-next.0
+  - @backstage/backend-plugin-api@1.13.0-next.1
+  - @backstage/plugin-catalog-node@5.0.0-next.1
+
 ## 0.6.13-next.0
 
 ### Patch Changes

@@ -1,5 +1,16 @@
 # @backstage/backend-defaults
 
+## 0.20.1-next.1
+
+### Patch Changes
+
+- 99003e0: Fixed scheduled tasks with `scope: 'local'` and `frequency: { trigger: 'manual' }`, which used to run once a second instead of waiting to be triggered.
+- 69de7df: The root logger now also redacts secrets that contain characters that JSON escapes, such as the line breaks in a private key. Before, the JSON output printed them in clear text. A secret that starts with another secret is now also redacted whole, not only the part they share.
+- e73a43c: WebSocket routes now support named path parameters such as `/rooms/:roomId`. Literal routes take precedence, including when a client uses percent encoding. To match a literal leading colon, register it as `%3A`.
+- Updated dependencies
+  - @backstage/backend-plugin-api@1.13.0-next.1
+  - @backstage/plugin-auth-node@0.8.1-next.1
+
 ## 0.20.1-next.0
 
 ### Patch Changes

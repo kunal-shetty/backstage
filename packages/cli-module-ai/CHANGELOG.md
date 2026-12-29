@@ -1,5 +1,14 @@
 # @backstage/cli-module-ai
 
+## 0.1.2-next.1
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/catalog-model@1.10.5-next.0
+  - @backstage/cli-node@0.5.0-next.1
+  - @backstage/catalog-client@1.16.6-next.0
+
 ## 0.1.2-next.0
 
 ### Patch Changes

@@ -1,5 +1,14 @@
 # @backstage/plugin-devtools-backend
 
+## 0.5.25-next.1
+
+### Patch Changes
+
+- 5f995eb: Added read-only `get-config`, `get-info`, and `get-scheduled-tasks` actions to the actions registry, each requiring the same permission as its DevTools page. See the plugin README for details.
+- Updated dependencies
+  - @backstage/plugin-devtools-common@0.1.30-next.0
+  - @backstage/backend-plugin-api@1.13.0-next.1
+
 ## 0.5.25-next.0
 
 ### Patch Changes
