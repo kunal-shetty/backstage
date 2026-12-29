@@ -27,6 +27,7 @@ import {
 } from '@internal/frontend';
 import {
   coreExtensionData,
+  type TitleTranslation,
   createExtensionBlueprint,
   createExtensionInput,
 } from '../wiring';
@@ -59,7 +60,7 @@ interface PageSubPage {
   path: string;
   /** The sub-page's tab label, defaulting to {@link PageSubPage.path}. */
   label: string;
-  titleTranslation?: TranslationRefTuple<undefined>;
+  titleTranslation?: TitleTranslation;
   /** The sub-page's tab icon, if the author supplied one. */
   icon?: IconElement;
   /** The sub-page content, including its extension boundary. */
@@ -139,7 +140,7 @@ function PageContent(props: {
 function PluginPageShell(props: {
   node: AppNode;
   title: string;
-  titleTranslation?: TranslationRefTuple<undefined>;
+  titleTranslation?: TitleTranslation;
   icon?: IconElement;
   noHeader?: boolean;
   subPages?: readonly PageSubPage[];
@@ -404,7 +405,7 @@ function collectSubPages(
 function createPageElement(options: {
   node: AppNode;
   resolvedTitle: string;
-  titleTranslation?: TranslationRefTuple<undefined>;
+  titleTranslation?: TitleTranslation;
   resolvedIcon?: IconElement;
   titleRouteRef?: RouteRef;
   pluginId: string;

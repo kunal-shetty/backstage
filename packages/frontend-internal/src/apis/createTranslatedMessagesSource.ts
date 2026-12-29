@@ -19,18 +19,12 @@ import type {
   ErrorApi,
   TranslationApi,
   TranslationRef,
-  TranslationRefTuple,
+  TitleTranslation,
 } from '@backstage/frontend-plugin-api';
 
 const reportedErrors = new WeakSet<Error>();
 
-// Blueprints attach the override to the selection so each extension can
-// configure its own title even when multiple extensions share a message.
-export type TitleSelection = TranslationRefTuple<undefined> & {
-  readonly configuredTitle?: string;
-};
-
-function sameSelection(a?: TitleSelection, b?: TitleSelection) {
+function sameSelection(a?: TitleTranslation, b?: TitleTranslation) {
   return (
     a?.ref === b?.ref &&
     a?.key === b?.key &&
@@ -44,7 +38,7 @@ interface RetainedTranslations {
   language: string;
   refs: ReadonlySet<TranslationRef>;
   values: readonly {
-    selection: TitleSelection;
+    selection: TitleTranslation;
     value: string;
   }[];
 }
@@ -55,7 +49,7 @@ export function createTranslatedMessagesSource(
     translationApi: TranslationApi;
     languageApi: AppLanguageApi;
     errorApi: ErrorApi;
-    selections: readonly (TitleSelection | undefined)[];
+    selections: readonly (TitleTranslation | undefined)[];
   },
   previousState?: RetainedTranslations,
 ) {

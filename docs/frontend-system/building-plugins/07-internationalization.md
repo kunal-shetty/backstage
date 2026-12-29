@@ -399,21 +399,31 @@ of the referenced messages require values.
 ### Consuming title translations
 
 Extensions can provide `coreExtensionData.titleTranslation` alongside their static
-title. It contains a `TranslationRefTuple<undefined>` with a `ref` and `key`,
-selecting a message that needs no formatting values.
+title. Its `TitleTranslation` value extends `TranslationRefTuple<undefined>`
+with an optional `configuredTitle`. Use this override only when the selected
+language is `en`. For all other languages, translate the message as usual,
+even if it falls back to English.
 
-To render the translated title in React, pass the ref to `useTranslationRef` and
-translate the selected key. The hook uses the app translation API and waits for
-the selected language's resources:
+For example, pass the selected language from `coreApis.appLanguage` to your
+title component and update it when the language changes.
 
 ```tsx
 import {
-  TranslationRefTuple,
+  type TitleTranslation,
   useTranslationRef,
 } from '@backstage/frontend-plugin-api';
 
-function TranslatedTitle({ title }: { title: TranslationRefTuple<undefined> }) {
+function TranslatedTitle({
+  title,
+  language,
+}: {
+  title: TitleTranslation;
+  language: string;
+}) {
   const { t } = useTranslationRef(title.ref);
+  if (language === 'en' && title.configuredTitle !== undefined) {
+    return <>{title.configuredTitle}</>;
+  }
   return <>{t(title.key)}</>;
 }
 ```

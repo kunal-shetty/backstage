@@ -20,13 +20,24 @@ import { IconElement } from '../icons/types';
 import { RouteRef } from '../routing/RouteRef';
 import { createExtensionDataRef } from './createExtensionDataRef';
 
+/**
+ * A translation message and optional English title override for an extension.
+ *
+ * @public
+ */
+export interface TitleTranslation extends TranslationRefTuple<undefined> {
+  /**
+   * Overrides the message when English (`en`) is selected. Other languages
+   * use the usual translation fallbacks, even when falling back to English.
+   */
+  readonly configuredTitle?: string;
+}
+
 /** @public */
 export const coreExtensionData = {
   title: createExtensionDataRef<string>().with({ id: 'core.title' }),
   /** A translation message for consumers that opt in to translated titles. */
-  titleTranslation: createExtensionDataRef<
-    TranslationRefTuple<undefined>
-  >().with({
+  titleTranslation: createExtensionDataRef<TitleTranslation>().with({
     id: 'core.titleTranslation',
   }),
   /** An icon element for the extension. Should be exactly 24x24 pixels. */

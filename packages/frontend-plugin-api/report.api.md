@@ -455,7 +455,7 @@ export interface CoreApis {
 export const coreExtensionData: {
   title: ConfigurableExtensionDataRef<string, 'core.title', {}>;
   titleTranslation: ConfigurableExtensionDataRef<
-    TranslationRefTuple<undefined>,
+    TitleTranslation,
     'core.titleTranslation',
     {}
   >;
@@ -1798,7 +1798,7 @@ export const PageBlueprint: ExtensionBlueprint<{
         }
       >
     | ExtensionDataRef<
-        TranslationRefTuple<undefined>,
+        TitleTranslation,
         'core.titleTranslation',
         {
           optional: true;
@@ -1834,7 +1834,7 @@ export const PageBlueprint: ExtensionBlueprint<{
           }
         >
       | ConfigurableExtensionDataRef<
-          TranslationRefTuple<undefined>,
+          TitleTranslation,
           'core.titleTranslation',
           {
             optional: true;
@@ -2161,7 +2161,7 @@ export const SubPageBlueprint: ExtensionBlueprint<{
         }
       >
     | ExtensionDataRef<
-        TranslationRefTuple<undefined>,
+        TitleTranslation,
         'core.titleTranslation',
         {
           optional: true;
@@ -2223,6 +2223,11 @@ export const swappableComponentsApiRef: ApiRef<
 > & {
   readonly $$type: '@backstage/ApiRef';
 };
+
+// @public
+export interface TitleTranslation extends TranslationRefTuple<undefined> {
+  readonly configuredTitle?: string;
+}
 
 // @public
 export type ToastApi = {

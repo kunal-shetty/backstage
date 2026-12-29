@@ -173,7 +173,7 @@ const _default: import('@backstage/frontend-plugin-api').OverridableFrontendPlug
             }
           >
         | import('@backstage/frontend-plugin-api').ExtensionDataRef<
-            import('@backstage/frontend-plugin-api').TranslationRefTuple<undefined>,
+            import('@backstage/frontend-plugin-api').TitleTranslation,
             'core.titleTranslation',
             {
               optional: true;

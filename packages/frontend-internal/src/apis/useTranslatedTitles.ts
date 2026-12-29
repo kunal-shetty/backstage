@@ -15,16 +15,17 @@
  */
 
 import { useState, useSyncExternalStore } from 'react';
-import {
-  createTranslatedMessagesSource,
-  type TitleSelection,
-} from './createTranslatedMessagesSource';
+import type {
+  TitleTranslation,
+  TranslationRefTuple,
+} from '@backstage/frontend-plugin-api';
+import { createTranslatedMessagesSource } from './createTranslatedMessagesSource';
 
 /** @internal */
 export function getTitleTranslation(
-  title: string | TitleSelection | undefined,
+  title: string | TranslationRefTuple<undefined> | undefined,
   configuredTitle: string | undefined,
-): TitleSelection | undefined {
+): TitleTranslation | undefined {
   if (typeof title !== 'object') {
     return undefined;
   }
